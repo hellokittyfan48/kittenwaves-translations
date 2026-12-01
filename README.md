@@ -10,8 +10,8 @@ Community-submitted translation files for KittenWaves
 
 ## What will I get in return?
 - Complete or nearly complete translations will earn you:
-  - ~~A free KittenWaves license key~~ People wanted to abuse it, sorry
   - A Translator role in the [Discord Server](https://discord.gg/PKbutPa4wQ)
+  - That's it, we're broke
 
 ## Notes
 - Please only contribute translations if you're fluent or a native speaker of the language — we want accurate, natural phrasing, not machine-translated text
