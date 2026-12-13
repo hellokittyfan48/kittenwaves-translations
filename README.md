@@ -5,7 +5,7 @@ Community-submitted translation files for KittenWaves
 1. Fork this repository
 2. Add or update a translation JSON file in the appropriate language
 3. Open a pull request with your changes
-4. Wait for it to be merged and included in a future release
+4. Wait for it to be merged
 #### Don't know how to make a pull request or you're unsure of something? Feel free to DM @vx.aboveground on Discord!
 
 ## What will I get in return?
@@ -16,8 +16,6 @@ Community-submitted translation files for KittenWaves
 ## Notes
 - Please only contribute translations if you're fluent or a native speaker of the language — we want accurate, natural phrasing, not machine-translated text
 - You’re not required to maintain your translations — they're public so anyone can contribute or improve them
-- Translations are pulled manually — they'll only be included when I make a new release
-- Only the English file is updated directly
 - Missing translations will automatically fall back to English
 
 ## Thank you to all the translators
